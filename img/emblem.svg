@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Marie-Pierre DOAT</title>
+  <circle cx="32" cy="32" r="32" fill="#3f5f3c"/>
+  <path d="M32 50V27" stroke="#fbf9f4" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <path d="M32 38c-9.5 0-16.5-6.8-16.5-16.2C25 21.8 32 28.6 32 38z" fill="#cadcc3"/>
+  <path d="M32 31.5c0-11 7-18.5 17.5-18.5C49.5 24 42.5 31.5 32 31.5z" fill="#fbf9f4"/>
+  <ellipse cx="32" cy="51" rx="9" ry="2.6" fill="#c9a97e"/>
+</svg>
