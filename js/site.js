@@ -61,20 +61,15 @@
         if (next) { e.preventDefault(); select(next, true); }
       });
     });
-  });
-
-  /* Apparition douce des blocs au défilement */
-  var items = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add("is-visible"); io.unobserve(entry.target); }
+    /* Lien direct vers un onglet : mon_approche.html#pour-qui */
+    var wanted = location.hash && document.getElementById("tab-" + location.hash.slice(1));
+    if (wanted && tabs.indexOf(wanted) !== -1) {
+      select(wanted, false);
+      window.addEventListener("load", function () {
+        setTimeout(function () { root.scrollIntoView({ block: "start" }); }, 0);
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add("is-visible"); });
-  }
+    }
+  });
 
   /* Année du pied de page */
   var year = document.getElementById("annee");
