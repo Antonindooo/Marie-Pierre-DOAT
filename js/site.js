@@ -71,6 +71,26 @@
     }
   });
 
+  /* Avis patients : les plus longs sont repliés sur téléphone, avec « Lire la suite » */
+  document.querySelectorAll(".review blockquote").forEach(function (quote) {
+    if (quote.textContent.length < 300) return;
+    var review = quote.closest(".review");
+    review.classList.add("is-long");
+    if (!quote.id) quote.id = "avis-" + Math.random().toString(36).slice(2, 8);
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "review-more";
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-controls", quote.id);
+    btn.textContent = "Lire la suite";
+    btn.addEventListener("click", function () {
+      var open = review.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "Réduire" : "Lire la suite";
+    });
+    quote.insertAdjacentElement("afterend", btn);
+  });
+
   /* Année du pied de page */
   var year = document.getElementById("annee");
   if (year) year.textContent = String(new Date().getFullYear());
