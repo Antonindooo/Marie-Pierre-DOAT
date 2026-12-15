@@ -207,7 +207,7 @@ strong { font-weight: 650; color: var(--forest); }
 .hero-facts li { display: flex; align-items: center; gap: 8px; }
 .hero-facts i { color: var(--sage-600); font-size: 1.1rem; }
 
-.hero-visual { position: relative; width: 100%; max-width: 440px; justify-self: end; }
+.hero-visual { position: relative; }
 .hero-visual .arch {
   aspect-ratio: 4 / 4.6;
   border-radius: 999px 999px var(--radius-l) var(--radius-l);
@@ -545,8 +545,7 @@ strong { font-weight: 650; color: var(--forest); }
   .hero-grid > :first-child > .eyebrow { order: 1; }
   .hero-grid > :first-child > h1 { order: 1; margin-bottom: 22px; }
   .hero-visual { order: 2; margin: 4px 0 26px; }
-  .hero-visual { max-width: none; }
-  .hero-visual .arch { aspect-ratio: 16 / 5.5; border-radius: var(--radius-l); }
+  .hero-visual .arch { aspect-ratio: 16 / 7; border-radius: var(--radius-l); }
   .hero-visual .arch img { object-position: 40% 55%; }
   .intro-grid { gap: 22px; }
   .intro-grid .portrait-frame { max-width: 150px; margin-inline: 0; }
@@ -574,7 +573,7 @@ strong { font-weight: 650; color: var(--forest); }
   .hero-lead--secondary { font-size: 1rem; }
   .hero .btn-group .btn { flex: 1 1 100%; }
   .page-hero-grid { grid-template-columns: 1fr; }
-  .hero-visual .arch { aspect-ratio: 16 / 7.5; }
+  .hero-visual .arch { aspect-ratio: 16 / 9; }
   .page-hero .round { display: block; order: -1; justify-self: start; width: 84px; outline-width: 4px; }
   .page-hero-grid { gap: 20px; }
   .page-hero .eyebrow { font-size: 1rem; }
