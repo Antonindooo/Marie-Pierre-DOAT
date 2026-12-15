@@ -561,7 +561,13 @@ strong { font-weight: 650; color: var(--forest); }
   .hero-lead--secondary { font-size: 1rem; }
   .hero .btn-group .btn { flex: 1 1 100%; }
   /* Téléphone : photo d'accueil en bandeau, portrait en médaillon, pour ne pas enchaîner deux grandes photos */
-  .hero-visual .arch { aspect-ratio: 16 / 10; border-radius: var(--radius-l); }
+  .hero-grid { gap: 0; }
+  .hero-grid > :first-child { display: contents; }
+  .hero-grid > :first-child > * { order: 3; }
+  .hero-grid > :first-child > .eyebrow { order: 1; }
+  .hero-grid > :first-child > h1 { order: 1; margin-bottom: 22px; }
+  .hero-visual { order: 2; margin: 4px 0 26px; }
+  .hero-visual .arch { aspect-ratio: 16 / 9; border-radius: var(--radius-l); }
   .hero-visual .arch img { object-position: 40% 55%; }
   .intro-grid { gap: 22px; }
   .intro-grid .portrait-frame { max-width: 150px; margin-inline: 0; }
